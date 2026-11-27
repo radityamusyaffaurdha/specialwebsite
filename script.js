@@ -8,7 +8,7 @@
   const $ = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => [...c.querySelectorAll(s)];
   const NS = 'http://www.w3.org/2000/svg';
-  const PASSWORD = '271108';
+  const PASSWORD = '210109';
   const LOAD_MS = 7000;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const rand = (a, b) => a + Math.random() * (b - a);
